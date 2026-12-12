@@ -10,6 +10,8 @@ about its licence and links to no repository.
 
 SITE = "https://kor.azimulkabir.com"
 DEVELOPER = "https://azimulkabir.com"
+FACEBOOK = "https://www.facebook.com/getkorapp"
+INSTAGRAM = "https://www.instagram.com/getkorapp"
 EMAIL = "kor@azimulkabir.com"
 # The app is not released and its source is private, so the way in is an email, with a subject filled in.
 EARLY_ACCESS = {

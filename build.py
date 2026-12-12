@@ -75,7 +75,8 @@ def footer(t, privacy: str) -> str:
         f'<p>{e(f["disclaimer"])}</p>'
         f'<div class="links"><a href="{privacy}">{e(f["privacy"])}</a>'
         f'<a href="mailto:{c.EMAIL}">{e(f["contact"])}: {c.EMAIL}</a>'
-        f'<a href="{c.DEVELOPER}">{e(f["developer"])}</a></div>'
+        f'<a href="{c.DEVELOPER}">{e(f["developer"])}</a>'
+        f'<a href="{c.FACEBOOK}">Facebook</a><a href="{c.INSTAGRAM}">Instagram</a></div>'
         f'<p>{e(f["made"])}.</p>'
         '</div></footer>'
     )
