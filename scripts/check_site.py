@@ -13,7 +13,8 @@ from urllib.parse import unquote, urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ["index.html", "bn/index.html", "privacy/index.html", "404.html"]
-OUTSIDE = ("https://azimulkabir.com", "https://kor.azimulkabir.com", "mailto:kor@azimulkabir.com")
+OUTSIDE = ("https://azimulkabir.com", "https://kor.azimulkabir.com", "mailto:kor@azimulkabir.com",
+           "https://www.facebook.com/getkorapp", "https://www.instagram.com/getkorapp")
 errors: list[str] = []
 
 
